@@ -10,4 +10,5 @@ Classes:
 
 * [MeanBehaviour](MeanBehaviour)
 * [MeanTween](MeanTween)
-* [MeanSequence[(MeanSequence)
+* [MeanTweenUI](MeanTweenUI)
+* [MeanSequence](MeanSequence)
