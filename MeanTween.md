@@ -8,6 +8,7 @@ Add the MeanTween component to a GameObject to animate it
 * **Tween Type**:
     * Move: Tween the Position of the GameObject Transform
     * Rotate: Tween the Rotation of the GameObject Transform
+        * Rotate Around Axis: true or false, when true: choose axis x, y or z
     * Scale: Tween the Scale of the GameObject Transform
     * Sprite Alpha: Tween the alpha value of a Sprite Renderer.
     * Sprite Color: Tween the color of a Sprite Renderer.
