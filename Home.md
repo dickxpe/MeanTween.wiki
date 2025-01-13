@@ -6,6 +6,6 @@ Download the package from the Release page:
 * MeanTweenUlt.unitypackage: MeanTween for UltEvents
 * EventVisualizer: Modified EventVisualizer for UnityEvents & UltEvents
 
-[MeanBehaviour](MeanBehaviour)
-[MeanTween](MeanTween)
-[MeanSequence[(MeanSequence)
+* [MeanBehaviour](MeanBehaviour)
+* [MeanTween](MeanTween)
+* [MeanSequence[(MeanSequence)
