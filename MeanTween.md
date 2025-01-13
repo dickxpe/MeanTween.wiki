@@ -17,9 +17,9 @@ Add the MeanTween component to a GameObject to animate it
 * **Infinite loop**: Infinite or a specific number of loops.
 * **Space**: Tween Transform values in local or global space.
 * **Additive**: Should the target values be added to the current value or should they be used literally
-* Rotate Around Axis (only for Rotate): true or false, when true: choose axis x, y or z
+* ** Rotate Around Axis (only for Rotate)**: true or false, when true: choose axis x, y or z
 * **Target**: Type of target depend on the Tween Type:
-    * Move & Scale: x,y,z
+    * Move & Scale: x, y, z
     * Rotate: degrees
     * Sprite Alpha: alpha
     * Sprite Color: color
